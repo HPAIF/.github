@@ -1,4 +1,4 @@
-# AI Agents Factory
+# HPAIF — AI agents factory
 
 We build **AI agents that work as a team for founders** — open-source Claude Code plugins you
 install into your own project. Each agent is a specialist with strict rules; together they share
@@ -8,16 +8,16 @@ one private workspace, so what the lawyer knows, the accountant knows too.
 
 | Member | Repository | What it does |
 |---|---|---|
-| ⚖️ Lawyer | [ai-lawyer](https://github.com/aiagents-factory/ai-lawyer) | Legal research verified against official sources, contract review, legal history, legal-change watch |
-| 🧮 Accountant | [ai-accountant](https://github.com/aiagents-factory/ai-accountant) | Tax & accounting research, document registers, month-end close, tax watch |
+| ⚖️ Lawyer | [ai-lawyer](https://github.com/HPAIF/ai-lawyer) | Legal research verified against official sources, contract review, legal history, legal-change watch |
+| 🧮 Accountant | [ai-accountant](https://github.com/HPAIF/ai-accountant) | Tax & accounting research, document registers, month-end close, tax watch |
 | 🛠️ Technical members | coming | CTO, developer, DevOps and security agents |
 
-The catalog and the shared rules live in **[ai-team](https://github.com/aiagents-factory/ai-team)**.
+The catalog and the shared rules live in **[ai-team](https://github.com/HPAIF/ai-team)**.
 
 ## Get started
 
 ```
-/plugin marketplace add aiagents-factory/ai-team
+/plugin marketplace add HPAIF/ai-team
 /plugin install ai-lawyer@ai-team
 /plugin install ai-accountant@ai-team
 ```
